@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agy-search-jump": {
+      "command": "node",
+      "args": [
+        "server/search_jump_mcp.mjs"
+      ]
+    }
+  }
+}
